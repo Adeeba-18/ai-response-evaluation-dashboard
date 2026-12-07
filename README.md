@@ -4,6 +4,9 @@ A Power BI dashboard that visualizes structured evaluations of AI-generated resp
 
 **Important:** all data in this project is self-created practice data. No employer or client task data, prompts, or screenshots are used.
 
+## Example evaluation
+![Practice evaluation example](screenshots/evaluation-example.png)
+
 ## Status
 - [x] Evaluation rubric template (`AI_Evaluation_Rubric_Template.csv`)
 - [x] Practice dataset with 30 scored items (`AI_Evaluation_Practice_Dataset.csv`)
